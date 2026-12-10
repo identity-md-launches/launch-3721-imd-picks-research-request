@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-12-10T16:54:52Z",
+  "events": 14,
+  "binaryMarkets": 28,
+  "outcomes": 56,
+  "sameBookCompleteComparisons": 42,
+  "markdownJsonOrderedEventsMatch": true,
+  "inheritedCentralProbabilitiesMatched": 23,
+  "allPricesMatchRetainedSourceBoard": true,
+  "checks": [
+    "Strict JSON parsing and required fields",
+    "Ordered event/primary/alternative parity",
+    "Market side, signed line, period, p, interval, book, decimal, timestamp, EV and confidence parity",
+    "Binary probability/settlement normalization",
+    "Independent American conversion and both EV formulas",
+    "Margin-free normalization from complete pairs",
+    "Robustness ranking and summary order",
+    "All sources and observations pre-event",
+    "Agent provenance and NO BET gates"
+  ],
+  "artifacts": {
+    "report.md": "408f9851f3e06202b3642842bc2834a2b4e0f0be445f9d83ce7dfb3d6efbb102",
+    "report.json": "82baeef765e5de9fbc7e3b75ff17c6bfd3840d9661d0a2b686758170456f562a"
+  },
+  "authority": "Local arithmetic and artifact consistency only; does not independently certify predictive accuracy, source truth or wager execution."
+}

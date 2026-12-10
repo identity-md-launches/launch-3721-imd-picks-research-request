@@ -1,0 +1,42 @@
+{
+  "runId": "review-20261210T1643Z",
+  "startedAt": "2026-12-10T16:43:12Z",
+  "completedAt": "2026-12-10T16:55:23Z",
+  "deadline": "2026-12-10T17:01:12Z",
+  "draftMarkdownCreatedBeforeFinalCalculations": true,
+  "acceptedHandoffsReviewed": [
+    "specialist-stats.md",
+    "specialist-markets.md"
+  ],
+  "checkpoints": [
+    {
+      "name": "Frozen public-board capture",
+      "completedAt": "2026-12-10T16:45:13Z",
+      "events": 14
+    },
+    {
+      "name": "Dated decisive-source and settlement review",
+      "completedAt": "2026-12-10T16:46:40Z"
+    },
+    {
+      "name": "Final artifacts generated",
+      "completedAt": "2026-12-10T16:53:46Z"
+    },
+    {
+      "name": "Independent local parity and arithmetic validation",
+      "completedAt": "2026-12-10T16:54:52Z",
+      "status": "passed"
+    }
+  ],
+  "retryPolicy": "Finite manual discovery batches; collector uses one public request per URL with 12-second timeout, no scheduled retries; no access restriction bypassed.",
+  "outputPaths": [
+    "artifacts/report.md",
+    "artifacts/report.json"
+  ],
+  "gitCommitCreated": false,
+  "artifactHashes": {
+    "report.md": "408f9851f3e06202b3642842bc2834a2b4e0f0be445f9d83ce7dfb3d6efbb102",
+    "report.json": "82baeef765e5de9fbc7e3b75ff17c6bfd3840d9661d0a2b686758170456f562a"
+  },
+  "authority": "Local arithmetic and artifact consistency only; does not independently certify predictive accuracy, source truth or wager execution."
+}

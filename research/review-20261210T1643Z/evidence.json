@@ -1,0 +1,244 @@
+{
+  "reviewStartedAt": "2026-12-10T16:43:12Z",
+  "verificationCompletedAt": "2026-12-10T16:46:40Z",
+  "method": "Stage 1 normal-margin screen retained centrally. Rank every displayed moneyline and standard handicap side by minimum full-win probability in the declared grid. Add the observed SRS snapshot variants and wider +/-0.75-goal stress for Boston, Utah and Seattle; these are hypothetical stress sizes, not measured player effects. All tiers remain no-bet.",
+  "ratingSnapshot": {
+    "url": "https://www.hockey-reference.com/leagues/NHL_2027.html",
+    "kind": "indexed-secondary-statistics",
+    "fetchedAt": "2026-12-10T16:45:39Z",
+    "nhlSrs": {
+      "EDM": 0.73,
+      "BUF": -0.37,
+      "ANA": -0.25,
+      "MTL": -0.09,
+      "VGK": 0.48,
+      "OTT": 0.56,
+      "BOS": 0.48,
+      "TBL": 0.27,
+      "PIT": -0.5,
+      "FLA": 0.35,
+      "CGY": -1.1,
+      "NYI": 0.07,
+      "MIN": 0.84,
+      "CBJ": -0.28,
+      "CHI": -1.16,
+      "WPG": 0,
+      "STL": 0.47,
+      "UTA": -0.28,
+      "NSH": 0.31,
+      "VAN": -1.66,
+      "WSH": 0.33,
+      "SEA": -0.4
+    },
+    "note": "Indexed snapshots differ in some SRS hundredths despite unchanged participating-team sample sizes; inherited central inputs preserved and both versions included in sensitivity."
+  },
+  "facts": [
+    {
+      "event": 1,
+      "url": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-edmonton-oilers-preview-lineups",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:46:23Z",
+      "access": "indexed-official",
+      "quote": "narrowly fell 3-2 in a shootout",
+      "fact": "Buffalo's prior meeting was close; a single meeting receives no extra fitted weight.",
+      "limitation": "Edmonton's five-game winning run and uncertain Buffalo lineup oppose the protected home lean."
+    },
+    {
+      "event": 2,
+      "url": "https://www.nhl.com/canadiens/news/lines-and-defense-pairings-at-practice-dec-9-2026",
+      "publishedDate": "2026-12-09",
+      "fetchedAt": "2026-12-10T16:46:40Z",
+      "access": "indexed-official",
+      "quote": "Head coach Martin St-Louis confirmed the decision",
+      "fact": "Fowler was announced as Montreal's starter.",
+      "limitation": "Anaheim's starter and Montreal's final skaters remain unverified."
+    },
+    {
+      "event": 3,
+      "url": "https://www.nhl.com/goldenknights/news/topic/morning-skate/morning-skate-report-dec-10-2026",
+      "publishedDate": "2026-12-09",
+      "fetchedAt": "2026-12-10T16:45:39Z",
+      "access": "indexed-official",
+      "quote": "Mark Stone tallied three points",
+      "fact": "Stone returned in the prior game.",
+      "limitation": "Ottawa's home advantage and unresolved goalie matchup oppose an unqualified Vegas forecast."
+    },
+    {
+      "event": 4,
+      "url": "https://www.nhl.com/bruins/news/topic/playoff-news/bruins-place-david-pastrnak-on-ir-recall-alex-steeves-on-emergency-basis",
+      "publishedDate": "2026-12-09",
+      "fetchedAt": "2026-12-10T16:46:40Z",
+      "access": "indexed-official",
+      "quote": "on injured reserve",
+      "fact": "Boston placed Pastrnak on IR.",
+      "limitation": "The inherited ratings do not quantify this new absence; Boston's sensitivity is widened."
+    },
+    {
+      "event": 5,
+      "url": "https://www.nhl.com/penguins/news/topic/game-preview/game-preview-12-10-26-at-florida-panthers",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:45:39Z",
+      "access": "indexed-official",
+      "quote": "wins in five of their last seven games",
+      "fact": "Pittsburgh reports improved recent results.",
+      "limitation": "The season-strength screen favors Florida; the short run has no extra model weight."
+    },
+    {
+      "event": 6,
+      "url": "https://www.nhl.com/islanders/news/game-preview-islanders-vs-flames-dec-10-2026",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:45:39Z",
+      "access": "indexed-official",
+      "quote": "front end of a back-to-back",
+      "fact": "New York begins consecutive-day games.",
+      "limitation": "Starting-goalie allocation is not confirmed."
+    },
+    {
+      "event": 7,
+      "url": "https://www.nhl.com/news/rick-bowness-progressing-from-health-issue-won-t-coach-blue-jackets-on-thursday",
+      "publishedDate": "2026-12-09",
+      "fetchedAt": "2026-12-10T16:46:23Z",
+      "access": "indexed-official",
+      "quote": "sweeping four-game road trip",
+      "fact": "Columbus recently swept its road trip.",
+      "limitation": "The season-strength screen still favors Minnesota; recent form is contextual only."
+    },
+    {
+      "event": 8,
+      "url": "https://www.nhl.com/jets/news/topic/jets-news/gameday-blackhawks-at-jets-x7644",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:45:39Z",
+      "access": "indexed-official",
+      "quote": "7:00 pm MBT",
+      "fact": "Club listing implies 01:00 UTC, conflicting with the supplied 00:00 UTC and DK's 00:10 UTC.",
+      "limitation": "Fixture start identity is unresolved; no execution."
+    },
+    {
+      "event": 9,
+      "url": "https://www.nhl.com/blues/news/topic/gameday/preview-blues-at-mammoth-12102026",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:46:23Z",
+      "access": "indexed-official",
+      "quote": "lineup is significantly depleted due to injuries",
+      "fact": "Utah has several unresolved absences and returnees.",
+      "limitation": "Exact impact is unmeasured; the larger stress is illustrative."
+    },
+    {
+      "event": 10,
+      "url": "https://www.nhl.com/predators/news/game-day-preds-at-canucks-december-10-2026-12-10",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:45:39Z",
+      "access": "indexed-official",
+      "quote": "dropped each of their last eight games",
+      "fact": "Vancouver's recent results support the Nashville direction.",
+      "limitation": "Nashville also lost both games of its trip; the moneyline demands substantially more than the screen estimates."
+    },
+    {
+      "event": 11,
+      "url": "https://www.nhl.com/kraken/news/washington-capitals-vs-seattle-kraken-game-preview-projected-lines-121026",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:46:40Z",
+      "access": "indexed-official",
+      "quote": "No official word yet",
+      "fact": "Samoskevich's status was unresolved in Seattle's preview.",
+      "limitation": "Seattle's scoring lineup and inconsistent season-record snapshots weaken the protected forecast."
+    },
+    {
+      "event": 12,
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_45AM.pdf",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:46:23Z",
+      "access": "official-pdf",
+      "quote": "Doubtful",
+      "fact": "Anunoby was doubtful in the dated official report.",
+      "limitation": "The 11:15 ET report linked by the analytics page was inaccessible; final status is unknown."
+    },
+    {
+      "event": 13,
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_45AM.pdf",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:46:23Z",
+      "access": "official-pdf",
+      "quote": "Banchero, Paolo Out",
+      "fact": "Banchero was out and Giddey probable.",
+      "limitation": "Current minutes and unreconciled venue splits remain unknown."
+    },
+    {
+      "event": 14,
+      "url": "https://readthegame.com/today?ratings=adjusted",
+      "publishedDate": "2026-12-10",
+      "fetchedAt": "2026-12-10T16:45:14Z",
+      "access": "direct-secondary",
+      "quote": "Points per 100 possessions.",
+      "fact": "Adjusted net ratings: Indiana -1.6, Washington -6.7; team cutoffs differ.",
+      "limitation": "Haliburton reintegration is not a measured three-point benefit and no final minutes were verified."
+    }
+  ],
+  "rules": {
+    "url": "https://boothillcasino.com/wp-content/uploads/2026/10/KS-DKE-House-Rules-v13.0-EN-CLEAN-9.2.26.pdf",
+    "fetchedAt": "2026-12-10T16:46:40Z",
+    "kind": "official-book-jurisdiction-rules",
+    "nhl": "Printed p115 / PDF index114: full-game hockey includes OT unless excluded; shootout winner receives one settlement goal.",
+    "nba": "Printed p47 / PDF index46: full-game two-way NBA moneyline and spread include OT; listed three-way/quarter exceptions do not apply here.",
+    "limitation": "Kansas document establishes the reference convention only, not a reader's local market rules."
+  },
+  "timestampConvention": "Web fetchedAt records the measured UTC completion checkpoint of the bounded retrieval batch, not a claim of subsecond request timing. Direct board timestamps record receipt; server generation times are separate.",
+  "eventNotes": {
+    "1": {
+      "twoSentences": "Buffalo's one-goal cushion outranks Edmonton's outright chance under the same margin scenarios. Unknown starters and missing lineup effects leave the expensive protected side without value.",
+      "counterEvidence": "The screen's Edmonton moneyline probability exceeds its margin-free price benchmark; the primary ranks by probability floor, not by that central discrepancy."
+    },
+    "2": {
+      "twoSentences": "A small adjusted-strength gap favors Anaheim with a goal and a half over either outright forecast. Final skaters and Anaheim's starter remain unresolved.",
+      "counterEvidence": "Montreal's home edge and announced goalie favor the opposing outright alternative; those effects are not calibrated to player performance."
+    },
+    "3": {
+      "twoSentences": "Comparable adjusted strengths favor Vegas with a goal and a half over Ottawa outright. The heavy protected-side price exceeds the central screen's fair price.",
+      "counterEvidence": "Ottawa's slightly stronger season input and home edge support the runner-up; no confirmed goalie matchup was obtained."
+    },
+    "4": {
+      "twoSentences": "Boston's inherited season strength supports its one-goal cushion within the expanded stress grid. The newly observed Pastrnak absence makes the old central estimate especially tentative.",
+      "counterEvidence": "The fresh injury information is absent from the inherited central ratings; the larger stress is a hypothetical sensitivity test, not a quantified adjustment."
+    },
+    "5": {
+      "twoSentences": "Pittsburgh's cushion narrowly beats Florida outright on minimum scenario probability. Florida's stronger season input and unknown starters limit that narrow ranking advantage.",
+      "counterEvidence": "The minimum scenario probabilities are nearly tied, so small modeling changes could reverse the primary and runner-up."
+    },
+    "6": {
+      "twoSentences": "New York's season-strength advantage gives its moneyline the highest scenario floor. The small central EV disappears under plausible goalie and lineup shifts.",
+      "counterEvidence": "Calgary with a goal and a half has a higher central cover probability but a lower scenario minimum; selecting by central p would change the primary."
+    },
+    "7": {
+      "twoSentences": "Columbus with a goal and a half is more robust than Minnesota outright in the tested scenarios. The protected price is too short even at the central screen probability.",
+      "counterEvidence": "Minnesota has the stronger inherited season input; Columbus's short recent run is context and receives no extra numerical bonus."
+    },
+    "8": {
+      "twoSentences": "Winnipeg's stronger season input puts its moneyline above Chicago's protected side on scenario floor. The conflicting club start time prevents treating this as an executable event match.",
+      "counterEvidence": "Chicago's protected side has a positive central screen EV while Winnipeg's does not, illustrating the difference between probability ranking and value."
+    },
+    "9": {
+      "twoSentences": "St Louis's stronger season input and one-goal cushion produce the highest event-level scenario floor. Unresolved Utah availability makes both central probabilities and apparent value fragile.",
+      "counterEvidence": "The protected side's high central p does not survive the widened scenarios at the quoted break-even probability; the outright alternative also has a negative conservative EV."
+    },
+    "10": {
+      "twoSentences": "Nashville's large adjusted-strength advantage supports its outright forecast. Its moneyline price requires a much higher win probability than the uncalibrated screen provides.",
+      "counterEvidence": "Vancouver with a goal and a half outranks Nashville minus a goal and a half as the alternative; the expensive favorite is not a value inference."
+    },
+    "11": {
+      "twoSentences": "Seattle's one-goal cushion ranks ahead of Washington outright across the expanded scenarios. Unresolved forwards and conflicting season records leave the central edge unvalidated.",
+      "counterEvidence": "Washington retains the stronger inherited season input; Seattle's apparent central handicap edge is sensitive to both lineup and score-distribution assumptions."
+    },
+    "12": {
+      "twoSentences": "New York's adjusted-strength advantage gives its moneyline the highest scenario floor. Unresolved wing availability and stale team cutoffs limit confidence.",
+      "counterEvidence": "Charlotte plus 4.5 is more likely than New York minus 4.5 in the central screen, so the observed protected home spread becomes the runner-up."
+    },
+    "13": {
+      "twoSentences": "Orlando's better adjusted defense supports an outright forecast ahead of Chicago's protected spread on scenario floor. Missing minutes evidence and the expensive moneyline prevent a value claim.",
+      "counterEvidence": "Chicago plus 8.5 has a large positive central screen EV but loses its edge under the low-probability scenarios; source views also displayed different spreads."
+    },
+    "14": {
+      "twoSentences": "Indiana's adjusted-strength advantage gives its moneyline a higher scenario floor than Washington plus 4.5. A near-coin-flip central estimate and unknown reintegration effects leave the favorite unattractive.",
+      "counterEvidence": "Washington plus 4.5 has the higher central p, but the hypothetical Indiana improvement scenario sharply reduces its floor; the primary depends on the declared robustness criterion."
+    }
+  }
+}

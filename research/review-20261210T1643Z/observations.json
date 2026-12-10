@@ -1,0 +1,552 @@
+[
+  {
+    "key": "board-nhl1",
+    "url": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133&itm_content=NHL&tb_edate=n7days&tb_page=1",
+    "attempts": 1,
+    "httpStatus": 200,
+    "fetchedAt": "2026-12-10T16:45:13Z",
+    "sourceGeneratedAt": "2026-12-10T16:44:10+00:00",
+    "games": [
+      {
+        "title": "BOS Bruins @ TB Lightning",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "TB Lightning",
+            "american": "\u2212155"
+          },
+          {
+            "label": "BOS Bruins",
+            "american": "+130"
+          },
+          {
+            "label": "TB Lightning -1.5",
+            "american": "+170"
+          },
+          {
+            "label": "BOS Bruins +1.5",
+            "american": "\u2212205"
+          },
+          {
+            "label": "Over 5.5",
+            "american": "\u2212120"
+          },
+          {
+            "label": "Under 5.5",
+            "american": "+100"
+          }
+        ]
+      },
+      {
+        "title": "PIT Penguins @ FLA Panthers",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "FLA Panthers",
+            "american": "\u2212198"
+          },
+          {
+            "label": "PIT Penguins",
+            "american": "+164"
+          },
+          {
+            "label": "FLA Panthers -1.5",
+            "american": "+120"
+          },
+          {
+            "label": "PIT Penguins +1.5",
+            "american": "\u2212142"
+          },
+          {
+            "label": "Over 6.5",
+            "american": "\u2212110"
+          },
+          {
+            "label": "Under 6.5",
+            "american": "\u2212110"
+          }
+        ]
+      },
+      {
+        "title": "MIN Wild @ CBJ Blue Jackets",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "CBJ Blue Jackets",
+            "american": "+120"
+          },
+          {
+            "label": "MIN Wild",
+            "american": "\u2212142"
+          },
+          {
+            "label": "MIN Wild -1.5",
+            "american": "+180"
+          },
+          {
+            "label": "CBJ Blue Jackets +1.5",
+            "american": "\u2212218"
+          },
+          {
+            "label": "Over 5.5",
+            "american": "\u2212125"
+          },
+          {
+            "label": "Under 5.5",
+            "american": "+105"
+          }
+        ]
+      },
+      {
+        "title": "EDM Oilers @ BUF Sabres",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "BUF Sabres",
+            "american": "+105"
+          },
+          {
+            "label": "EDM Oilers",
+            "american": "\u2212125"
+          },
+          {
+            "label": "EDM Oilers -1.5",
+            "american": "+200"
+          },
+          {
+            "label": "BUF Sabres +1.5",
+            "american": "\u2212245"
+          },
+          {
+            "label": "Over 6.5",
+            "american": "\u2212102"
+          },
+          {
+            "label": "Under 6.5",
+            "american": "\u2212118"
+          }
+        ]
+      },
+      {
+        "title": "CHI Blackhawks @ WPG Jets",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "WPG Jets",
+            "american": "\u2212225"
+          },
+          {
+            "label": "CHI Blackhawks",
+            "american": "+185"
+          },
+          {
+            "label": "WPG Jets -1.5",
+            "american": "+114"
+          },
+          {
+            "label": "CHI Blackhawks +1.5",
+            "american": "\u2212135"
+          },
+          {
+            "label": "Over 6.5",
+            "american": "+114"
+          },
+          {
+            "label": "Under 6.5",
+            "american": "\u2212135"
+          }
+        ]
+      },
+      {
+        "title": "ANA Ducks @ MTL Canadiens",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "MTL Canadiens",
+            "american": "\u2212162"
+          },
+          {
+            "label": "ANA Ducks",
+            "american": "+136"
+          },
+          {
+            "label": "MTL Canadiens -1.5",
+            "american": "+150"
+          },
+          {
+            "label": "ANA Ducks +1.5",
+            "american": "\u2212180"
+          },
+          {
+            "label": "Over 6.5",
+            "american": "\u2212135"
+          },
+          {
+            "label": "Under 6.5",
+            "american": "+114"
+          }
+        ]
+      },
+      {
+        "title": "CGY Flames @ NY Islanders",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "NY Islanders",
+            "american": "\u2212175"
+          },
+          {
+            "label": "CGY Flames",
+            "american": "+145"
+          },
+          {
+            "label": "NY Islanders -1.5",
+            "american": "+150"
+          },
+          {
+            "label": "CGY Flames +1.5",
+            "american": "\u2212180"
+          },
+          {
+            "label": "Over 5.5",
+            "american": "\u2212130"
+          },
+          {
+            "label": "Under 5.5",
+            "american": "+110"
+          }
+        ]
+      },
+      {
+        "title": "VGK Golden Knights @ OTT Senators",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "OTT Senators",
+            "american": "\u2212130"
+          },
+          {
+            "label": "VGK Golden Knights",
+            "american": "+110"
+          },
+          {
+            "label": "OTT Senators -1.5",
+            "american": "+195"
+          },
+          {
+            "label": "VGK Golden Knights +1.5",
+            "american": "\u2212238"
+          },
+          {
+            "label": "Over 5.5",
+            "american": "\u2212125"
+          },
+          {
+            "label": "Under 5.5",
+            "american": "+105"
+          }
+        ]
+      },
+      {
+        "title": "NSH Predators @ VAN Canucks",
+        "displayStart": "Thu 12/10 \u00b7 9:10 PM ET",
+        "rows": [
+          {
+            "label": "VAN Canucks",
+            "american": "+230"
+          },
+          {
+            "label": "NSH Predators",
+            "american": "\u2212285"
+          },
+          {
+            "label": "NSH Predators -1.5",
+            "american": "\u2212110"
+          },
+          {
+            "label": "VAN Canucks +1.5",
+            "american": "\u2212110"
+          },
+          {
+            "label": "Over 6.5",
+            "american": "\u2212108"
+          },
+          {
+            "label": "Under 6.5",
+            "american": "\u2212112"
+          }
+        ]
+      },
+      {
+        "title": "STL Blues @ UTA Mammoth",
+        "displayStart": "Thu 12/10 \u00b7 9:10 PM ET",
+        "rows": [
+          {
+            "label": "UTA Mammoth",
+            "american": "\u2212142"
+          },
+          {
+            "label": "STL Blues",
+            "american": "+120"
+          },
+          {
+            "label": "UTA Mammoth -1.5",
+            "american": "+185"
+          },
+          {
+            "label": "STL Blues +1.5",
+            "american": "\u2212225"
+          },
+          {
+            "label": "Over 6.5",
+            "american": "\u2212102"
+          },
+          {
+            "label": "Under 6.5",
+            "american": "\u2212118"
+          }
+        ]
+      }
+    ],
+    "status": "observed"
+  },
+  {
+    "key": "board-nhl2",
+    "url": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133&itm_content=NHL&tb_edate=n7days&tb_page=2",
+    "attempts": 1,
+    "httpStatus": 200,
+    "fetchedAt": "2026-12-10T16:45:13Z",
+    "sourceGeneratedAt": "2026-12-10T16:44:10+00:00",
+    "games": [
+      {
+        "title": "WAS Capitals @ SEA Kraken",
+        "displayStart": "Thu 12/10 \u00b7 9:40 PM ET",
+        "rows": [
+          {
+            "label": "SEA Kraken",
+            "american": "+150"
+          },
+          {
+            "label": "WAS Capitals",
+            "american": "\u2212180"
+          },
+          {
+            "label": "WAS Capitals -1.5",
+            "american": "+130"
+          },
+          {
+            "label": "SEA Kraken +1.5",
+            "american": "\u2212155"
+          },
+          {
+            "label": "Over 6.5",
+            "american": "\u2212122"
+          },
+          {
+            "label": "Under 6.5",
+            "american": "+102"
+          }
+        ]
+      }
+    ],
+    "status": "observed"
+  },
+  {
+    "key": "board-nba",
+    "url": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42648&tb_edate=n7days&tb_page=1",
+    "attempts": 1,
+    "httpStatus": 200,
+    "fetchedAt": "2026-12-10T16:45:13Z",
+    "sourceGeneratedAt": "2026-12-10T16:44:09+00:00",
+    "games": [
+      {
+        "title": "NY Knicks @\nCHA Hornets",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "CHA Hornets",
+            "american": "+165"
+          },
+          {
+            "label": "NY Knicks",
+            "american": "\u2212197"
+          },
+          {
+            "label": "NY Knicks -4.5",
+            "american": "\u2212115"
+          },
+          {
+            "label": "CHA Hornets +4.5",
+            "american": "\u2212105"
+          },
+          {
+            "label": "Over 208.5",
+            "american": "\u2212108"
+          },
+          {
+            "label": "Under 208.5",
+            "american": "\u2212112"
+          }
+        ]
+      },
+      {
+        "title": "IND Pacers @\nWAS Wizards",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "WAS Wizards",
+            "american": "+164"
+          },
+          {
+            "label": "IND Pacers",
+            "american": "\u2212197"
+          },
+          {
+            "label": "IND Pacers -4.5",
+            "american": "\u2212115"
+          },
+          {
+            "label": "WAS Wizards +4.5",
+            "american": "\u2212105"
+          },
+          {
+            "label": "Over 233.5",
+            "american": "\u2212107"
+          },
+          {
+            "label": "Under 233.5",
+            "american": "\u2212113"
+          }
+        ]
+      },
+      {
+        "title": "CHI Bulls @\nORL Magic",
+        "displayStart": "Thu 12/10 \u00b7 7:10 PM ET",
+        "rows": [
+          {
+            "label": "ORL Magic",
+            "american": "\u2212324"
+          },
+          {
+            "label": "CHI Bulls",
+            "american": "+261"
+          },
+          {
+            "label": "ORL Magic -8.5",
+            "american": "\u2212102"
+          },
+          {
+            "label": "CHI Bulls +8.5",
+            "american": "\u2212119"
+          },
+          {
+            "label": "Over 222.5",
+            "american": "\u2212110"
+          },
+          {
+            "label": "Under 222.5",
+            "american": "\u2212110"
+          }
+        ]
+      }
+    ],
+    "status": "observed"
+  },
+  {
+    "key": "edm",
+    "url": "https://www.nhl.com/oilers/news/topic/game-previews/preview-oilers-at-sabres-12-10-26",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "mtl",
+    "url": "https://www.nhl.com/canadiens/news/topic/practice/lines-and-defense-pairings-at-practice-dec-9-2026",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "vgk",
+    "url": "https://www.nhl.com/goldenknights/news/topic/morning-skate/morning-skate-report-dec-10-2026",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "tbl",
+    "url": "https://www.nhl.com/lightning/news/nuts-bolts-battling-the-bruins-dec-10-2026",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "pit",
+    "url": "https://www.nhl.com/penguins/news/topic/game-preview/game-preview-12-10-26-at-florida-panthers",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "nyi",
+    "url": "https://www.nhl.com/islanders/news/game-preview-islanders-vs-flames-dec-10-2026",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "cbj",
+    "url": "https://www.nhl.com/news/rick-bowness-progressing-from-health-issue-won-t-coach-blue-jackets-on-thursday",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "wpg",
+    "url": "https://www.nhl.com/jets/news/topic/jets-news/gameday-blackhawks-at-jets-x7644",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "stl",
+    "url": "https://www.nhl.com/blues/news/topic/gameday/preview-blues-at-mammoth-12102026",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "van",
+    "url": "https://www.nhl.com/canucks/news/canucks-finish-homestand-with-predators-in-town-on-thursday-night",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "sea",
+    "url": "https://www.nhl.com/kraken/news",
+    "attempts": 1,
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "fetchedAt": "2026-12-10T16:45:13Z"
+  },
+  {
+    "key": "nba",
+    "url": "https://readthegame.com/today?ratings=adjusted",
+    "attempts": 1,
+    "httpStatus": 200,
+    "fetchedAt": "2026-12-10T16:45:14Z",
+    "status": "observed",
+    "title": "NBA Gameday \u00b7 Thursday, December 10 | Read the Game"
+  }
+]
