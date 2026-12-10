@@ -1,0 +1,565 @@
+{
+  "method": "Stage 1 uncalibrated normal-margin screen at displayed DraftKings Network odds; EV is illustrative, not actionable",
+  "rows": [
+    {
+      "event": 1,
+      "league": "NHL",
+      "away": "EDM",
+      "home": "BUF",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "EDM",
+          "market": "moneyline",
+          "line": 0,
+          "american": -125,
+          "decimal": 1.8,
+          "p_screen": 0.572711,
+          "implied": 0.555556,
+          "illustrative_EV": 0.03088,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "BUF",
+          "market": "handicap",
+          "line": 1.5,
+          "american": -245,
+          "decimal": 1.408163,
+          "p_screen": 0.653078,
+          "implied": 0.710145,
+          "illustrative_EV": -0.08036,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 2,
+      "league": "NHL",
+      "away": "ANA",
+      "home": "MTL",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "ANA",
+          "market": "handicap",
+          "line": 1.5,
+          "american": -180,
+          "decimal": 1.555556,
+          "p_screen": 0.678006,
+          "implied": 0.642857,
+          "illustrative_EV": 0.054676,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "MTL",
+          "market": "moneyline",
+          "line": 0,
+          "american": -162,
+          "decimal": 1.617284,
+          "p_screen": 0.545695,
+          "implied": 0.618321,
+          "illustrative_EV": -0.117456,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 3,
+      "league": "NHL",
+      "away": "VGK",
+      "home": "OTT",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "VGK",
+          "market": "handicap",
+          "line": 1.5,
+          "american": -238,
+          "decimal": 1.420168,
+          "p_screen": 0.683367,
+          "implied": 0.704142,
+          "illustrative_EV": -0.029504,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "OTT",
+          "market": "moneyline",
+          "line": 0,
+          "american": -130,
+          "decimal": 1.769231,
+          "p_screen": 0.539744,
+          "implied": 0.565217,
+          "illustrative_EV": -0.045069,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 4,
+      "league": "NHL",
+      "away": "BOS",
+      "home": "TBL",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "BOS",
+          "market": "handicap",
+          "line": 1.5,
+          "american": -205,
+          "decimal": 1.487805,
+          "p_screen": 0.707304,
+          "implied": 0.672131,
+          "illustrative_EV": 0.05233,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "TBL",
+          "market": "moneyline",
+          "line": 0,
+          "american": -155,
+          "decimal": 1.645161,
+          "p_screen": 0.512524,
+          "implied": 0.607843,
+          "illustrative_EV": -0.156816,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 5,
+      "league": "NHL",
+      "away": "PIT",
+      "home": "FLA",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "PIT",
+          "market": "handicap",
+          "line": 1.5,
+          "american": -142,
+          "decimal": 1.704225,
+          "p_screen": 0.617509,
+          "implied": 0.586777,
+          "illustrative_EV": 0.052374,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "FLA",
+          "market": "moneyline",
+          "line": 0,
+          "american": -198,
+          "decimal": 1.505051,
+          "p_screen": 0.609486,
+          "implied": 0.66443,
+          "illustrative_EV": -0.082693,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 6,
+      "league": "NHL",
+      "away": "CGY",
+      "home": "NYI",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "NYI",
+          "market": "moneyline",
+          "line": 0,
+          "american": -175,
+          "decimal": 1.571429,
+          "p_screen": 0.63723,
+          "implied": 0.636364,
+          "illustrative_EV": 0.001362,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "NYI",
+          "market": "handicap",
+          "line": -1.5,
+          "american": 150,
+          "decimal": 2.5,
+          "p_screen": 0.410656,
+          "implied": 0.4,
+          "illustrative_EV": 0.02664,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 7,
+      "league": "NHL",
+      "away": "MIN",
+      "home": "CBJ",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "MIN",
+          "market": "moneyline",
+          "line": 0,
+          "american": -148,
+          "decimal": 1.675676,
+          "p_screen": 0.574193,
+          "implied": 0.596774,
+          "illustrative_EV": -0.037839,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "CBJ",
+          "market": "handicap",
+          "line": 1.5,
+          "american": -205,
+          "decimal": 1.487805,
+          "p_screen": 0.651682,
+          "implied": 0.672131,
+          "illustrative_EV": -0.030425,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 8,
+      "league": "NHL",
+      "away": "CHI",
+      "home": "WPG",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "CHI",
+          "market": "handicap",
+          "line": 1.5,
+          "american": -135,
+          "decimal": 1.740741,
+          "p_screen": 0.591034,
+          "implied": 0.574468,
+          "illustrative_EV": 0.028837,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "WPG",
+          "market": "moneyline",
+          "line": 0,
+          "american": -225,
+          "decimal": 1.444444,
+          "p_screen": 0.635598,
+          "implied": 0.692308,
+          "illustrative_EV": -0.081914,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 9,
+      "league": "NHL",
+      "away": "STL",
+      "home": "UTA",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "STL",
+          "market": "handicap",
+          "line": 1.5,
+          "american": -225,
+          "decimal": 1.444444,
+          "p_screen": 0.750537,
+          "implied": 0.692308,
+          "illustrative_EV": 0.084109,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "STL",
+          "market": "moneyline",
+          "line": 0,
+          "american": 120,
+          "decimal": 2.2,
+          "p_screen": 0.539533,
+          "implied": 0.454545,
+          "illustrative_EV": 0.186973,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 10,
+      "league": "NHL",
+      "away": "NSH",
+      "home": "VAN",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "NSH",
+          "market": "moneyline",
+          "line": 0,
+          "american": -285,
+          "decimal": 1.350877,
+          "p_screen": 0.65285,
+          "implied": 0.74026,
+          "illustrative_EV": -0.11808,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "NSH",
+          "market": "handicap",
+          "line": -1.5,
+          "american": -110,
+          "decimal": 1.909091,
+          "p_screen": 0.427047,
+          "implied": 0.52381,
+          "illustrative_EV": -0.184728,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 11,
+      "league": "NHL",
+      "away": "WSH",
+      "home": "SEA",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "SEA",
+          "market": "handicap",
+          "line": 1.5,
+          "american": -155,
+          "decimal": 1.645161,
+          "p_screen": 0.689103,
+          "implied": 0.607843,
+          "illustrative_EV": 0.133685,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "WSH",
+          "market": "moneyline",
+          "line": 0,
+          "american": -180,
+          "decimal": 1.555556,
+          "p_screen": 0.533319,
+          "implied": 0.642857,
+          "illustrative_EV": -0.170393,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 12,
+      "league": "NBA",
+      "away": "NYK",
+      "home": "CHA",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "NYK",
+          "market": "moneyline",
+          "line": 0,
+          "american": -197,
+          "decimal": 1.507614,
+          "p_screen": 0.612287,
+          "implied": 0.6633,
+          "illustrative_EV": -0.076907,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "NYK",
+          "market": "handicap",
+          "line": -4.5,
+          "american": -115,
+          "decimal": 1.869565,
+          "p_screen": 0.464257,
+          "implied": 0.534884,
+          "illustrative_EV": -0.132041,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 13,
+      "league": "NBA",
+      "away": "CHI",
+      "home": "ORL",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "CHI",
+          "market": "handicap",
+          "line": 8.5,
+          "american": -119,
+          "decimal": 1.840336,
+          "p_screen": 0.631282,
+          "implied": 0.543379,
+          "illustrative_EV": 0.16177,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "ORL",
+          "market": "moneyline",
+          "line": 0,
+          "american": -324,
+          "decimal": 1.308642,
+          "p_screen": 0.645457,
+          "implied": 0.764151,
+          "illustrative_EV": -0.155328,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    },
+    {
+      "event": 14,
+      "league": "NBA",
+      "away": "IND",
+      "home": "WAS",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "WAS",
+          "market": "handicap",
+          "line": 4.5,
+          "american": -105,
+          "decimal": 1.952381,
+          "p_screen": 0.623369,
+          "implied": 0.512195,
+          "illustrative_EV": 0.217054,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        },
+        {
+          "role": "runner-up",
+          "team": "IND",
+          "market": "moneyline",
+          "line": 0,
+          "american": -197,
+          "decimal": 1.507614,
+          "p_screen": 0.524185,
+          "implied": 0.6633,
+          "illustrative_EV": -0.209732,
+          "push_or_half_win_probability": 0,
+          "local_availability_verified": false,
+          "actionable": false
+        }
+      ]
+    }
+  ]
+}

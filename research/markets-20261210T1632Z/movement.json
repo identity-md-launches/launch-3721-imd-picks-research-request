@@ -1,0 +1,20 @@
+{
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_edate=n7days&tb_eg=42133&tb_emt=0",
+  "market": "full-game two-way away moneyline, American odds",
+  "earlier_display_updated_et": "2026-12-10 06:11 ET",
+  "later_display_updated_et": "2026-12-10 11:32 ET",
+  "scope": "Only NHL page-1 fixtures 1–10; no earlier synchronized observation for fixture 11 or NBA",
+  "quotes": [
+    {"event": 1, "away": "EDM", "earlier": -118, "later": -125},
+    {"event": 2, "away": "ANA", "earlier": 136, "later": 136},
+    {"event": 3, "away": "VGK", "earlier": 105, "later": 110},
+    {"event": 4, "away": "BOS", "earlier": 130, "later": 130},
+    {"event": 5, "away": "PIT", "earlier": 150, "later": 164},
+    {"event": 6, "away": "CGY", "earlier": 145, "later": 145},
+    {"event": 7, "away": "MIN", "earlier": -162, "later": -148},
+    {"event": 8, "away": "CHI", "earlier": 190, "later": 185},
+    {"event": 9, "away": "STL", "earlier": 110, "later": 120},
+    {"event": 10, "away": "NSH", "earlier": -225, "later": -285}
+  ],
+  "limitation": "The first-party page refreshes; this is a transient displayed quote comparison, not an archived opening line or a locally executable price."
+}

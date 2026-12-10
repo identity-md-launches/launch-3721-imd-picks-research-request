@@ -1,5 +1,13 @@
 # IMD PICKS: statistics handoff
 
+## Stage 2 markets specialist
+
+[specialist-markets.md](specialist-markets.md) adds a dated DraftKings Network board for all 14 fixtures, both sides of full-game moneylines, handicaps and totals, selected primary and runner-up forecasts, illustrative implied probabilities and EV, settlement sources, limited observed movement, and access gaps. Its [board, offline calculation, outcomes and movement record](research/markets-20261210T1632Z/) preserve the transient observations. All events remain **NO BET**: the model is uncalibrated, local executable prices/availability were not verified, and lineup uncertainties remain. One assistant did this stage; no other agent or independent reviewer ran.
+
+The requested `artifacts/` path is excluded from submission by the final task rule, so the report is at the repository root.
+
+## Stage 1 statistics specialist
+
 [specialist-stats.md](specialist-stats.md) covers the 14 supplied NHL/NBA fixtures as Stage 1 of 3: dated team evidence, conditional primary/alternative forecasts, uncertainty, injuries and rest.
 
 The final task rule excludes `artifacts/` from submission, so the requested specialist report is delivered at the repository root. Supporting files use the unique run directory `research/stats-20261210T162210Z/`.

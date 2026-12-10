@@ -1,0 +1,439 @@
+{
+  "book_display": "DraftKings Network / DraftKings Sportsbook",
+  "rows": [
+    {
+      "event": 1,
+      "league": "NHL",
+      "away": "EDM",
+      "home": "BUF",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": -125,
+        "home": 105
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": -1.5,
+          "american": 200
+        },
+        "home": {
+          "line": 1.5,
+          "american": -245
+        }
+      },
+      "total": {
+        "line": 6.5,
+        "over": -102,
+        "under": -118
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 2,
+      "league": "NHL",
+      "away": "ANA",
+      "home": "MTL",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": 136,
+        "home": -162
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": 1.5,
+          "american": -180
+        },
+        "home": {
+          "line": -1.5,
+          "american": 150
+        }
+      },
+      "total": {
+        "line": 6.5,
+        "over": -135,
+        "under": 114
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 3,
+      "league": "NHL",
+      "away": "VGK",
+      "home": "OTT",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": 110,
+        "home": -130
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": 1.5,
+          "american": -238
+        },
+        "home": {
+          "line": -1.5,
+          "american": 195
+        }
+      },
+      "total": {
+        "line": 5.5,
+        "over": -125,
+        "under": 105
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 4,
+      "league": "NHL",
+      "away": "BOS",
+      "home": "TBL",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": 130,
+        "home": -155
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": 1.5,
+          "american": -205
+        },
+        "home": {
+          "line": -1.5,
+          "american": 170
+        }
+      },
+      "total": {
+        "line": 5.5,
+        "over": -120,
+        "under": 100
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 5,
+      "league": "NHL",
+      "away": "PIT",
+      "home": "FLA",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": 164,
+        "home": -198
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": 1.5,
+          "american": -142
+        },
+        "home": {
+          "line": -1.5,
+          "american": 120
+        }
+      },
+      "total": {
+        "line": 6.5,
+        "over": -110,
+        "under": -110
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 6,
+      "league": "NHL",
+      "away": "CGY",
+      "home": "NYI",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": 145,
+        "home": -175
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": 1.5,
+          "american": -180
+        },
+        "home": {
+          "line": -1.5,
+          "american": 150
+        }
+      },
+      "total": {
+        "line": 6.5,
+        "over": 114,
+        "under": -135
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 7,
+      "league": "NHL",
+      "away": "MIN",
+      "home": "CBJ",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": -148,
+        "home": 124
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": -1.5,
+          "american": 170
+        },
+        "home": {
+          "line": 1.5,
+          "american": -205
+        }
+      },
+      "total": {
+        "line": 5.5,
+        "over": -125,
+        "under": 105
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 8,
+      "league": "NHL",
+      "away": "CHI",
+      "home": "WPG",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": 185,
+        "home": -225
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": 1.5,
+          "american": -135
+        },
+        "home": {
+          "line": -1.5,
+          "american": 114
+        }
+      },
+      "total": {
+        "line": 6.5,
+        "over": 114,
+        "under": -135
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 9,
+      "league": "NHL",
+      "away": "STL",
+      "home": "UTA",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": 120,
+        "home": -142
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": 1.5,
+          "american": -225
+        },
+        "home": {
+          "line": -1.5,
+          "american": 185
+        }
+      },
+      "total": {
+        "line": 6.5,
+        "over": -102,
+        "under": -118
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 10,
+      "league": "NHL",
+      "away": "NSH",
+      "home": "VAN",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": -285,
+        "home": 230
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": -1.5,
+          "american": -110
+        },
+        "home": {
+          "line": 1.5,
+          "american": -110
+        }
+      },
+      "total": {
+        "line": 6.5,
+        "over": -108,
+        "under": -112
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 11,
+      "league": "NHL",
+      "away": "WSH",
+      "home": "SEA",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42133",
+      "source_page": 2,
+      "display_updated_et": "2026-12-10 11:35 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": -180,
+        "home": 150
+      },
+      "handicap_market": "puck line",
+      "handicap": {
+        "away": {
+          "line": -1.5,
+          "american": 130
+        },
+        "home": {
+          "line": 1.5,
+          "american": -155
+        }
+      },
+      "total": {
+        "line": 6.5,
+        "over": -122,
+        "under": 102
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 12,
+      "league": "NBA",
+      "away": "NYK",
+      "home": "CHA",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42648",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": -197,
+        "home": 165
+      },
+      "handicap_market": "spread",
+      "handicap": {
+        "away": {
+          "line": -4.5,
+          "american": -115
+        },
+        "home": {
+          "line": 4.5,
+          "american": -105
+        }
+      },
+      "total": {
+        "line": 208.5,
+        "over": -108,
+        "under": -112
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 13,
+      "league": "NBA",
+      "away": "CHI",
+      "home": "ORL",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42648",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": 261,
+        "home": -324
+      },
+      "handicap_market": "spread",
+      "handicap": {
+        "away": {
+          "line": 8.5,
+          "american": -119
+        },
+        "home": {
+          "line": -8.5,
+          "american": -102
+        }
+      },
+      "total": {
+        "line": 222.5,
+        "over": -110,
+        "under": -110
+      },
+      "local_availability_verified": false
+    },
+    {
+      "event": 14,
+      "league": "NBA",
+      "away": "IND",
+      "home": "WAS",
+      "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42648",
+      "source_page": 1,
+      "display_updated_et": "2026-12-10 11:32 ET",
+      "period": "full game",
+      "moneyline": {
+        "away": -197,
+        "home": 164
+      },
+      "handicap_market": "spread",
+      "handicap": {
+        "away": {
+          "line": -4.5,
+          "american": -115
+        },
+        "home": {
+          "line": 4.5,
+          "american": -105
+        }
+      },
+      "total": {
+        "line": 233.5,
+        "over": -107,
+        "under": -113
+      },
+      "local_availability_verified": false
+    }
+  ]
+}
