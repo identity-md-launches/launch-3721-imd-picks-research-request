@@ -1,0 +1,1067 @@
+{
+  "method": "Uncalibrated normal-margin sensitivity screen; assumptions in specialist-stats.md",
+  "events": [
+    {
+      "event": 1,
+      "league": "NHL",
+      "away": "EDM",
+      "home": "BUF",
+      "espn_id_supplied_unverified": 401892894,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": 0.47652830188679246,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "EDM",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.5727108824116094,
+          "sensitivity_range": [
+            0.48567254595336534,
+            0.681867440430872
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.5194067586264904
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.5727108824116094
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.6247178971937153
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "EDM",
+          "handicap": 1.5,
+          "market": "puck line",
+          "p_full_win": 0.7764334316638742,
+          "sensitivity_range": [
+            0.6817008700817191,
+            0.8697269049658457
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.734207331291254
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.7764334316638742
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.814557961147666
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 2,
+      "league": "NHL",
+      "away": "ANA",
+      "home": "MTL",
+      "espn_id_supplied_unverified": 401892895,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": -0.29846153846153844,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "MTL",
+          "handicap": 1.5,
+          "market": "puck line",
+          "p_full_win": 0.7554421440441568,
+          "sensitivity_range": [
+            0.6715486718491053,
+            0.838370943749821
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.7956919259072338
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.7554421440441568
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.7112706483517371
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "MTL",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.5456953613488964,
+          "sensitivity_range": [
+            0.4709862069722119,
+            0.6314177978371047
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.5984775110702849
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.5456953613488964
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.49209249040248315
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 3,
+      "league": "NHL",
+      "away": "VGK",
+      "home": "OTT",
+      "espn_id_supplied_unverified": 401892896,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": -0.2594484760522497,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "VGK",
+          "handicap": 1.5,
+          "market": "puck line",
+          "p_full_win": 0.6833670752181535,
+          "sensitivity_range": [
+            0.6023531172401477,
+            0.7699867394348997
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.6340201334152358
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6833670752181535
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.7296486062752007
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "OTT",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.5397436329860912,
+          "sensitivity_range": [
+            0.4654831012143905,
+            0.6231523332421303
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.5926640359943129
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.5397436329860912
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.48610864237774765
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 4,
+      "league": "NHL",
+      "away": "BOS",
+      "home": "TBL",
+      "espn_id_supplied_unverified": 401892897,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": -0.08163265306122455,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "BOS",
+          "handicap": 1.5,
+          "market": "puck line",
+          "p_full_win": 0.7073040647581152,
+          "sensitivity_range": [
+            0.6240373398513832,
+            0.795464491339126
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.6594309251786457
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.7073040647581152
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.7517924979497075
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "TBL",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.5125236026698833,
+          "sensitivity_range": [
+            0.43118594961314904,
+            0.5947834552636714
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.565926466614814
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.5125236026698833
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.4588948936638092
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 5,
+      "league": "NHL",
+      "away": "PIT",
+      "home": "FLA",
+      "espn_id_supplied_unverified": 401892898,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": -0.7227450980392156,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "FLA",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.6094857157948477,
+          "sensitivity_range": [
+            0.5248578353820498,
+            0.7140731044894421
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.6600480493976952
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6094857157948477
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.5569984457339261
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "PIT",
+          "handicap": 1.5,
+          "market": "puck line",
+          "p_full_win": 0.6175086865837874,
+          "sensitivity_range": [
+            0.5265441018772251,
+            0.7159487206950834
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.565263847953249
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6175086865837874
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.6676958531713505
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 6,
+      "league": "NHL",
+      "away": "CGY",
+      "home": "NYI",
+      "espn_id_supplied_unverified": 401892899,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": -0.912769230769231,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "NYI",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.6372302408905176,
+          "sensitivity_range": [
+            0.5461183364629563,
+            0.7474578561581415
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.6864031348680877
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6372302408905176
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.5856813869508724
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "NYI",
+          "handicap": -1.5,
+          "market": "puck line",
+          "p_full_win": 0.4106559370502757,
+          "sensitivity_range": [
+            0.3081673009690151,
+            0.5057196286624968
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.46364991168910025
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.4106559370502757
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.35924658276620686
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 7,
+      "league": "NHL",
+      "away": "MIN",
+      "home": "CBJ",
+      "espn_id_supplied_unverified": 401892900,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": 0.48635220125786155,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "MIN",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.574192632283995,
+          "sensitivity_range": [
+            0.4870232075550482,
+            0.683917308623766
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.52091220538859
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.574192632283995
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.6261501326572512
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "CBJ",
+          "handicap": 1.5,
+          "market": "puck line",
+          "p_full_win": 0.6516816411533639,
+          "sensitivity_range": [
+            0.5529076657622288,
+            0.7532357884440948
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.7000276096556384
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6516816411533639
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.6007346654362286
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 8,
+      "league": "NHL",
+      "away": "CHI",
+      "home": "WPG",
+      "espn_id_supplied_unverified": 401892901,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": -0.9014658925979682,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "WPG",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.6355982758556328,
+          "sensitivity_range": [
+            0.5448935870045648,
+            0.7454450731281466
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.6848600892723212
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6355982758556328
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.5839863741940292
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "CHI",
+          "handicap": 1.5,
+          "market": "puck line",
+          "p_full_win": 0.5910339270995374,
+          "sensitivity_range": [
+            0.49678836589214626,
+            0.6932495475210594
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.5380769125678831
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.5910339270995374
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.6423774151794683
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 9,
+      "league": "NHL",
+      "away": "STL",
+      "home": "UTA",
+      "espn_id_supplied_unverified": 401892902,
+      "starts_utc_supplied": "2026-12-11T02:00:00Z",
+      "away_margin_model": 0.25806938159879333,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "STL",
+          "handicap": 1.5,
+          "market": "puck line",
+          "p_full_win": 0.7505369841447088,
+          "sensitivity_range": [
+            0.6595184703606258,
+            0.8433100506017581
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.7059409463413747
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.7505369841447088
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.7912585598955324
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "STL",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.5395330710170888,
+          "sensitivity_range": [
+            0.45386898380062907,
+            0.6390727590324591
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.4858971652964011
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.5395330710170888
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.5924581501076265
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 10,
+      "league": "NHL",
+      "away": "NSH",
+      "home": "VAN",
+      "espn_id_supplied_unverified": 401892903,
+      "starts_utc_supplied": "2026-12-11T02:00:00Z",
+      "away_margin_model": 1.0218682944876063,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "NSH",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.6528499595351422,
+          "sensitivity_range": [
+            0.5499900553260617,
+            0.7776998288630416
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.6019550906337487
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6528499595351422
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.7011259609822919
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "NSH",
+          "handicap": -1.5,
+          "market": "puck line",
+          "p_full_win": 0.4270472037654002,
+          "sensitivity_range": [
+            0.3126684752241708,
+            0.5446969371715784
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.37504822306011115
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.4270472037654002
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.48034751103750684
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 11,
+      "league": "NHL",
+      "away": "WSH",
+      "home": "SEA",
+      "espn_id_supplied_unverified": 401892904,
+      "starts_utc_supplied": "2026-12-11T02:30:00Z",
+      "away_margin_model": 0.2173979591836735,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "WSH",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.533318570641744,
+          "sensitivity_range": [
+            0.4474388432861914,
+            0.6320434770653256
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.47966244754034415
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.533318570641744
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.5863750380262583
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "WSH",
+          "handicap": 1.5,
+          "market": "puck line",
+          "p_full_win": 0.74554557567501,
+          "sensitivity_range": [
+            0.6549416385783606,
+            0.8387771068221921
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -0.35,
+              "p_full_win": 0.7005289001488908
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.74554557567501
+            },
+            {
+              "away_margin_shift": 0.35,
+              "p_full_win": 0.7867377639202866
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 12,
+      "league": "NBA",
+      "away": "NYK",
+      "home": "CHA",
+      "espn_id_supplied_unverified": 401937107,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": 3.423425978445831,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "NYK",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.6122872889079402,
+          "sensitivity_range": [
+            0.4770888242124457,
+            0.7120123186343019
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -2,
+              "p_full_win": 0.54721132736036
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6122872889079402
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "NYK",
+          "handicap": -3.5,
+          "market": "spread",
+          "p_full_win": 0.4974542993783469,
+          "sensitivity_range": [
+            0.35359107580729865,
+            0.5952578084988435
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -2,
+              "p_full_win": 0.4313069138816879
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.4974542993783469
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 13,
+      "league": "NBA",
+      "away": "CHI",
+      "home": "ORL",
+      "espn_id_supplied_unverified": 401937108,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": -4.477003484320558,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "ORL",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.6454568966994366,
+          "sensitivity_range": [
+            0.5399116574421732,
+            0.7592936575445435
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -1.5,
+              "p_full_win": 0.6907874486936008
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6454568966994366
+            },
+            {
+              "away_margin_shift": 1.5,
+              "p_full_win": 0.5979651469859811
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "CHI",
+          "handicap": 8.5,
+          "market": "spread",
+          "p_full_win": 0.6312816367111613,
+          "sensitivity_range": [
+            0.5200887564346837,
+            0.7376364549030259
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": -1.5,
+              "p_full_win": 0.5832636080852002
+            },
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6312816367111613
+            },
+            {
+              "away_margin_shift": 1.5,
+              "p_full_win": 0.6773315029672038
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    },
+    {
+      "event": 14,
+      "league": "NBA",
+      "away": "IND",
+      "home": "WAS",
+      "espn_id_supplied_unverified": 401937109,
+      "starts_utc_supplied": "2026-12-11T00:00:00Z",
+      "away_margin_model": 0.7279069767441859,
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "outcomes": [
+        {
+          "role": "primary",
+          "team": "IND",
+          "handicap": 0,
+          "market": "moneyline",
+          "p_full_win": 0.5241845736542294,
+          "sensitivity_range": [
+            0.47148933283966865,
+            0.6932060702120907
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.5241845736542294
+            },
+            {
+              "away_margin_shift": 3,
+              "p_full_win": 0.6219700329632493
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        },
+        {
+          "role": "runner-up",
+          "team": "IND",
+          "handicap": 3.5,
+          "market": "spread",
+          "p_full_win": 0.6377029473063571,
+          "sensitivity_range": [
+            0.5717693136737892,
+            0.7947859488351563
+          ],
+          "key_scenarios": [
+            {
+              "away_margin_shift": 0,
+              "p_full_win": 0.6377029473063571
+            },
+            {
+              "away_margin_shift": 3,
+              "p_full_win": 0.7265212820840055
+            }
+          ],
+          "price": "not observed",
+          "implied_probability": null,
+          "EV": null,
+          "availability_verified": false,
+          "book_settlement_verified": false,
+          "reference_convention": "Full game including overtime; NHL includes shootout winner. Half-point handicap cannot push under this assumed convention."
+        }
+      ]
+    }
+  ]
+}

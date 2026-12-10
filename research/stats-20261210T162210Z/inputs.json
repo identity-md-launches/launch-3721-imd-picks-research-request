@@ -1,0 +1,136 @@
+{
+  "run_id": "stats-20261210T162210Z",
+  "nhl_source": "https://www.hockey-reference.com/leagues/NHL_2027.html",
+  "nhl_data_cutoff": "Participating-team records match through 2026-12-08; fetched indexed season table before games on 2026-12-10. Other teams in the table are stale and are excluded.",
+  "nhl": {
+    "EDM": {
+      "n": 33,
+      "srs": 0.73
+    },
+    "BUF": {
+      "n": 30,
+      "srs": -0.37
+    },
+    "ANA": {
+      "n": 32,
+      "srs": -0.25
+    },
+    "MTL": {
+      "n": 32,
+      "srs": -0.09
+    },
+    "VGK": {
+      "n": 32,
+      "srs": 0.47
+    },
+    "OTT": {
+      "n": 33,
+      "srs": 0.56
+    },
+    "BOS": {
+      "n": 29,
+      "srs": 0.48
+    },
+    "TBL": {
+      "n": 29,
+      "srs": 0.28
+    },
+    "PIT": {
+      "n": 31,
+      "srs": -0.5
+    },
+    "FLA": {
+      "n": 31,
+      "srs": 0.36
+    },
+    "CGY": {
+      "n": 32,
+      "srs": -1.09
+    },
+    "NYI": {
+      "n": 30,
+      "srs": 0.07
+    },
+    "MIN": {
+      "n": 33,
+      "srs": 0.84
+    },
+    "CBJ": {
+      "n": 28,
+      "srs": -0.28
+    },
+    "CHI": {
+      "n": 32,
+      "srs": -1.15
+    },
+    "WPG": {
+      "n": 33,
+      "srs": -0.01
+    },
+    "STL": {
+      "n": 31,
+      "srs": 0.46
+    },
+    "UTA": {
+      "n": 32,
+      "srs": -0.29
+    },
+    "NSH": {
+      "n": 31,
+      "srs": 0.32
+    },
+    "VAN": {
+      "n": 33,
+      "srs": -1.65
+    },
+    "WSH": {
+      "n": 28,
+      "srs": 0.33
+    },
+    "SEA": {
+      "n": 29,
+      "srs": -0.38
+    }
+  },
+  "nba_source": "https://readthegame.com/today?ratings=adjusted",
+  "nba": {
+    "NYK": {
+      "n": 23,
+      "net": 2,
+      "through": "2026-12-06"
+    },
+    "CHA": {
+      "n": 21,
+      "net": -8.5,
+      "through": "2026-12-07"
+    },
+    "CHI": {
+      "n": 22,
+      "net": -6,
+      "through": "2026-12-07"
+    },
+    "ORL": {
+      "n": 21,
+      "net": -1.3,
+      "through": "2026-12-06"
+    },
+    "IND": {
+      "n": 23,
+      "net": -1.6,
+      "through": "2026-12-07"
+    },
+    "WAS": {
+      "n": 23,
+      "net": -6.7,
+      "through": "2026-12-06"
+    }
+  },
+  "nhl_observation_window_utc": [
+    "2026-12-10T16:22:10Z",
+    "2026-12-10T16:28:00Z"
+  ],
+  "nba_observation_window_utc": [
+    "2026-12-10T16:22:10Z",
+    "2026-12-10T16:28:00Z"
+  ]
+}

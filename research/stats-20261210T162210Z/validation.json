@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "events": 14,
+  "outcomes": 28,
+  "checks": [
+    "offline deterministic recomputation",
+    "normal-CDF anchors, symmetry and handicap monotonicity",
+    "supplied identifier coverage and ordering",
+    "report probability and range consistency",
+    "sensitivity envelope includes all named scenarios",
+    "missing prices prohibit implied probability, EV and betting tiers",
+    "agent disclosure and source links present"
+  ],
+  "authority": "Local self-check only; no independent review or forecast validation."
+}

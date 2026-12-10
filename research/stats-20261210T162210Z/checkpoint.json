@@ -1,0 +1,12 @@
+{
+  "run_id": "stats-20261210T162210Z",
+  "stage": 1,
+  "role": "statistics specialist",
+  "started_utc": "2026-12-10T16:22:10Z",
+  "checkpoint": "Complete: 14 events, 28 conditional forecasts; report, sources, model and local validation delivered outside artifacts/.",
+  "agents_run": 1,
+  "odds_used_in_model": false,
+  "retry_policy": "At most one direct request per blocked endpoint, followed by an official club/league fallback; no challenge, login, geo or paywall bypass. Cached search extracts are identified separately.",
+  "validation": "PASS: deterministic recomputation, numeric invariants, event/identifier coverage, report/JSON consistency; not independent research validation.",
+  "deliverable": "specialist-stats.md"
+}
